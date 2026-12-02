@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sara stars – 3D figurice</title>
+<meta name="description" content="Sara stars – 3D figurice iz Sarine radionice. Katalog stiže uskoro!">
+<link rel="icon" href="maskota.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --pink: #C2417A;
+    --pink-soft: #FFE3EE;
+    --purple: #6447B8;
+    --yellow: #FFD84D;
+    --ink: #3A2333;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    font-family: Fredoka, system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--pink-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    overflow-x: hidden;
+  }
+  main {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    background: #fff;
+    border: 3px solid var(--purple);
+    border-radius: 28px;
+    padding: 36px 28px 32px;
+    text-align: center;
+  }
+  .logo { width: 100%; max-width: 300px; height: auto; display: block; margin: 0 auto; }
+  .mascot-wrap { position: relative; width: 170px; height: 170px; margin: 28px auto 8px; }
+  .mascot { width: 100%; height: 100%; animation: bob 2.6s ease-in-out infinite; }
+  .sparkle { position: absolute; animation: twinkle 2s ease-in-out infinite; }
+  .s1 { top: 2px; right: 0; width: 26px; fill: #FFB800; }
+  .s2 { bottom: 14px; left: -6px; width: 20px; fill: #FF8FB8; animation-delay: .7s; }
+  .s3 { bottom: -2px; right: 14px; width: 15px; fill: #9B7BE0; animation-delay: 1.3s; }
+  h1 { font-weight: 600; font-size: 30px; line-height: 1.2; color: var(--pink); margin: 12px 0 10px; }
+  p { font-size: 18px; line-height: 1.5; margin: 0 auto; max-width: 340px; }
+  .badge {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: var(--yellow);
+    font-weight: 500;
+    font-size: 17px;
+  }
+  footer { margin-top: 26px; font-size: 14px; color: #6B5A66; }
+  @keyframes bob { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-10px) rotate(4deg); } }
+  @keyframes twinkle { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(.6); opacity: .5; } }
+  @media (prefers-reduced-motion: reduce) { .mascot, .sparkle { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.svg" alt="Sara stars">
+  <div class="mascot-wrap" aria-hidden="true">
+    <img class="mascot" src="maskota.svg" alt="">
+    <svg class="sparkle s1" viewBox="-10 -10 20 20"><path d="M0,-10 Q1,-1 10,0 Q1,1 0,10 Q-1,1 -10,0 Q-1,-1 0,-10Z"/></svg>
+    <svg class="sparkle s2" viewBox="-10 -10 20 20"><path d="M0,-10 Q1,-1 10,0 Q1,1 0,10 Q-1,1 -10,0 Q-1,-1 0,-10Z"/></svg>
+    <svg class="sparkle s3" viewBox="-10 -10 20 20"><path d="M0,-10 Q1,-1 10,0 Q1,1 0,10 Q-1,1 -10,0 Q-1,-1 0,-10Z"/></svg>
+  </div>
+  <h1>Katalog stiže uskoro!</h1>
+  <p>Sara upravo štampa nove figurice na svom 3D štampaču. Uskoro ćeš ovde moći da vidiš sve figurice, cene i boje.</p>
+  <div class="badge">Hvala na poseti!</div>
+  <footer>3D figurice iz Sarine radionice</footer>
+</main>
+</body>
+</html>
