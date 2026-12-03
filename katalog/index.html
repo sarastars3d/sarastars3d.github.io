@@ -6,6 +6,12 @@
 <meta name="robots" content="noindex">
 <title>Sara stars – katalog 3D figurica</title>
 <meta name="description" content="3D figurice iz Sarine radionice – pogledaj šta ima u ponudi.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sara stars">
+<meta property="og:title" content="Sara stars – katalog 3D figurica">
+<meta property="og:description" content="3D figurice iz Sarine radionice – pogledaj šta ima u ponudi.">
+<meta property="og:url" content="https://sarastars3d.github.io/katalog/">
+<meta property="og:image" content="https://sarastars3d.github.io/og.png">
 <link rel="icon" href="../maskota.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,6 +55,9 @@
     transition: box-shadow .3s, border-color .3s;
   }
   .card.istaknuta { border-color: var(--purple); box-shadow: 0 0 0 4px rgba(100, 71, 184, .25); }
+  a.slike { text-decoration: none; }
+  .naziv a { color: inherit; text-decoration: none; }
+  .naziv a:hover { text-decoration: underline; }
   .slike { position: relative; aspect-ratio: 4 / 5; background: #FFF6FA; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
   .slike img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: start; }
   .slike img.bez { object-fit: contain; padding: 22%; }
@@ -100,9 +109,9 @@
 
 <template id="tpl-figurica">
   <article class="card">
-    <div class="slike"></div>
+    <a class="slike"></a>
     <div class="body">
-      <h3 class="naziv"></h3>
+      <h3 class="naziv"><a></a></h3>
       <div class="cena"></div>
       <p class="napomena"></p>
       <button class="share" type="button">
@@ -115,7 +124,7 @@
 
 <script>
 (function () {
-  var osnova = location.origin + location.pathname;
+  var osnova = new URL('.', location.href).href;
 
   function toast(tekst) {
     var t = document.getElementById('toast');
@@ -186,7 +195,10 @@
         var b = document.createElement('span'); b.className = 'badge'; b.textContent = 'Uskoro';
         box.appendChild(b);
       }
-      el.querySelector('.naziv').textContent = String(f.naziv || '');
+      var link = id ? 'f/' + id + '/' : null;
+      var nazivA = el.querySelector('.naziv a');
+      nazivA.textContent = String(f.naziv || '');
+      if (link) { nazivA.href = link; box.href = link; box.setAttribute('aria-label', 'Otvori ' + String(f.naziv || '')); }
       var c = cenaTekst(f);
       var cel = el.querySelector('.cena');
       if (c) cel.textContent = c; else cel.remove();
@@ -195,7 +207,7 @@
       el.querySelector('.share').addEventListener('click', function () {
         podeli('Sara stars – ' + f.naziv,
           'Vidi ovu figuricu iz Sarine 3D radionice: ' + f.naziv + '! ⭐',
-          osnova + (id ? '#' + id : ''));
+          osnova + (link || ''));
       });
       grid.appendChild(el);
     });
@@ -217,6 +229,7 @@
   function istakni() {
     var id = decodeURIComponent(location.hash.slice(1));
     if (!id) return;
+    if (/^[\w-]+$/.test(id) && document.getElementById(id)) { location.replace('f/' + id + '/'); return; }
     var el = document.getElementById(id);
     if (!el || !el.classList.contains('card')) return;
     el.scrollIntoView({ block: 'start' });
