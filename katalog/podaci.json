@@ -13,17 +13,25 @@
   ],
   "boje": [
     {
-      "naziv": "Roze",
-      "hex": "#FF9EC4"
+      "naziv": "Crvena",
+      "hex": "#CC0605"
     },
     {
-      "naziv": "Žuta",
-      "hex": "#FFD84D"
+      "naziv": "Smaragdna svilena (dvobojna)",
+      "hex": "#1FA38A"
     },
     {
-      "naziv": "Bela",
-      "hex": "#FFFFFF"
+      "naziv": "Sladoled roze",
+      "hex": "#EA899A"
+    },
+    {
+      "naziv": "Bela mat",
+      "hex": "#F4F4F0"
+    },
+    {
+      "naziv": "Crna mat",
+      "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-03T19:12:07.771Z"
+  "azurirano": "2026-12-03T19:31:29.193Z"
 }
