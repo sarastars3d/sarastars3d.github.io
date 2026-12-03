@@ -102,6 +102,7 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
   a.nazad { color: var(--purple); font-weight: 500; text-decoration: none; padding: 10px 4px; }
   a.nazad:hover { text-decoration: underline; }
   .card { background: #fff; border: 2px solid #EFD3E0; border-radius: 24px; overflow: hidden; }
+  .galerija { position: relative; }
   .slike { position: relative; aspect-ratio: 4 / 5; background: #FFF6FA; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
   .slike img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: start; }
   .slike img.bez { padding: 22%; }
@@ -129,9 +130,10 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
     <a class="nazad" href="../../">← Ceo katalog</a>
   </div>
   <article class="card">
-    <div class="slike">
+    <div class="galerija">
+      <div class="slike">
       ${slikeHtml}
-      ${slike.length > 1 ? `<span class="vise">${slike.length} slike ›</span>` : ''}
+      </div>
       ${f.status === 'Uskoro' ? '<span class="badge">Uskoro</span>' : ''}
     </div>
     <div class="body">
@@ -150,8 +152,10 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
   <p class="savet">Sviđa ti se? Javi Sari ili joj pošalji ovaj link!</p>
 </div>
 <div class="toast" id="toast" role="status"></div>
+<script src="../../../galerija.js"></script>
 <script>
 (function () {
+  if (window.SaraGalerija) window.SaraGalerija(document.querySelector('.galerija'), document.querySelector('.slike'));
   var naziv = ${JSON.stringify(String(f.naziv || '')).replace(/</g, '\\u003c')};
   var url = ${JSON.stringify(url).replace(/</g, '\\u003c')};
   function toast(t) {
