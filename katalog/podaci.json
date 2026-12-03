@@ -1,33 +1,18 @@
 {
-  "figurice": [
+  "figurice": [],
+  "boje": [
     {
-      "id": "primer-1",
-      "naziv": "Primer: Zvezdica privezak",
-      "cena": 300,
-      "status": "Dostupno",
-      "napomena": "Ovo je probna figurica. Pravi podaci stižu iz Sarine tabele.",
-      "slike": []
+      "naziv": "Roze",
+      "hex": "#FF9EC4"
     },
     {
-      "id": "primer-2",
-      "naziv": "Primer: Mačka koja spava",
-      "cena": 450,
-      "status": "Dostupno",
-      "napomena": "Može u bilo kojoj boji sa spiska ispod.",
-      "slike": []
+      "naziv": "Žuta",
+      "hex": "#FFD84D"
     },
     {
-      "id": "primer-3",
-      "naziv": "Primer: Zmajče",
-      "cena": null,
-      "status": "Uskoro",
-      "napomena": "",
-      "slike": []
+      "naziv": "Bela",
+      "hex": "#FFFFFF"
     }
   ],
-  "boje": [
-    { "naziv": "Roze", "hex": "#FF9EC4" },
-    { "naziv": "Žuta", "hex": "#FFD84D" },
-    { "naziv": "Bela", "hex": "#FFFFFF" }
-  ]
+  "azurirano": "2026-12-03T19:05:16.794Z"
 }
