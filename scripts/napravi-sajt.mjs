@@ -91,15 +91,15 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
 <link rel="icon" href="../../../maskota.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
   :root { --pink: #C2417A; --pink-soft: #FFE3EE; --purple: #6447B8; --yellow: #FFD84D; --ink: #3A2333; --muted: #6B5A66; }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: Fredoka, system-ui, sans-serif; color: var(--ink); background: var(--pink-soft); line-height: 1.45; }
+  body { margin: 0; font-family: Nunito, system-ui, sans-serif; color: var(--ink); background: var(--pink-soft); line-height: 1.45; }
   .wrap { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
   .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
   .top img { width: 150px; height: auto; display: block; }
-  a.nazad { color: var(--purple); font-weight: 500; text-decoration: none; padding: 10px 4px; }
+  a.nazad { color: var(--purple); font-weight: 700; text-decoration: none; padding: 10px 4px; }
   a.nazad:hover { text-decoration: underline; }
   .card { background: #fff; border: 2px solid #EFD3E0; border-radius: 24px; overflow: hidden; }
   .galerija { position: relative; }
@@ -107,13 +107,13 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
   .slike img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: start; }
   .slike img.bez { padding: 22%; }
   .vise { position: absolute; right: 12px; bottom: 12px; background: rgba(58, 35, 51, .75); color: #fff; font-size: 14px; padding: 3px 12px; border-radius: 999px; pointer-events: none; }
-  .badge { position: absolute; left: 12px; top: 12px; background: var(--yellow); font-weight: 500; font-size: 15px; padding: 4px 14px; border-radius: 999px; }
+  .badge { position: absolute; left: 12px; top: 12px; background: var(--yellow); font-weight: 700; font-size: 15px; padding: 4px 14px; border-radius: 999px; }
   .body { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; }
-  h1 { margin: 0; font-weight: 600; font-size: 28px; line-height: 1.2; }
-  .cena { font-weight: 500; font-size: 22px; color: var(--purple); }
+  h1 { margin: 0; font-weight: 800; font-size: 28px; line-height: 1.2; }
+  .cena { font-weight: 700; font-size: 22px; color: var(--purple); }
   .napomena { margin: 0; font-size: 17px; color: var(--muted); white-space: pre-line; }
   .dugmad { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
-  .btn { font: inherit; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 10px 18px; min-height: 44px; cursor: pointer; text-decoration: none; border: 2px solid var(--purple); }
+  .btn { font: inherit; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 10px 18px; min-height: 44px; cursor: pointer; text-decoration: none; border: 2px solid var(--purple); }
   .btn.glavno { background: var(--purple); color: #fff; }
   .btn.sporedno { background: #fff; color: var(--purple); }
   .btn svg { width: 18px; height: 18px; }
