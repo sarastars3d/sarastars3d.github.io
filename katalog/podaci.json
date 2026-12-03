@@ -1,5 +1,16 @@
 {
-  "figurice": [],
+  "figurice": [
+    {
+      "id": "f1796325120425",
+      "naziv": "Rastegljiva maca",
+      "cena": 300,
+      "status": "Dostupno",
+      "napomena": "Moze da se rasteže",
+      "slike": [
+        "slike/1nRLvNpS0hFRyXy1x5ubLSCfT_gC_rhPZ.jpg"
+      ]
+    }
+  ],
   "boje": [
     {
       "naziv": "Roze",
@@ -14,5 +25,5 @@
       "hex": "#FFFFFF"
     }
   ],
-  "azurirano": "2026-12-03T19:05:16.794Z"
+  "azurirano": "2026-12-03T19:12:07.771Z"
 }
