@@ -58,6 +58,7 @@
   a.slike { text-decoration: none; }
   .naziv a { color: inherit; text-decoration: none; }
   .naziv a:hover { text-decoration: underline; }
+  .galerija { position: relative; }
   .slike { position: relative; aspect-ratio: 4 / 5; background: #FFF6FA; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
   .slike img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: start; }
   .slike img.bez { object-fit: contain; padding: 22%; }
@@ -109,7 +110,7 @@
 
 <template id="tpl-figurica">
   <article class="card">
-    <a class="slike"></a>
+    <div class="galerija"><a class="slike"></a></div>
     <div class="body">
       <h3 class="naziv"><a></a></h3>
       <div class="cena"></div>
@@ -122,6 +123,7 @@
   </article>
 </template>
 
+<script src="../galerija.js"></script>
 <script>
 (function () {
   var osnova = new URL('.', location.href).href;
@@ -182,10 +184,6 @@
           img.alt = String(f.naziv || '') + (slike.length > 1 ? ' – slika ' + (i + 1) : '');
           box.appendChild(img);
         });
-        if (slike.length > 1) {
-          var v = document.createElement('span'); v.className = 'vise';
-          v.textContent = slike.length + ' slike ›'; box.appendChild(v);
-        }
       } else {
         var m = document.createElement('img');
         m.src = '../maskota.svg'; m.alt = ''; m.className = 'bez';
@@ -193,7 +191,7 @@
       }
       if (f.status === 'Uskoro') {
         var b = document.createElement('span'); b.className = 'badge'; b.textContent = 'Uskoro';
-        box.appendChild(b);
+        el.querySelector('.galerija').appendChild(b);
       }
       var link = id ? 'f/' + id + '/' : null;
       var nazivA = el.querySelector('.naziv a');
@@ -210,6 +208,7 @@
           osnova + (link || ''));
       });
       grid.appendChild(el);
+      if (window.SaraGalerija) window.SaraGalerija(el.querySelector('.galerija'), box);
     });
   }
 
