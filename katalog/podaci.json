@@ -1,6 +1,16 @@
 {
   "figurice": [
     {
+      "id": "f1796382504227",
+      "naziv": "Nindža držač olovke",
+      "cena": 450,
+      "status": "Dostupno",
+      "napomena": "Nemojte da ga držite blizu toplih mesta.",
+      "slike": [
+        "slike/1ASBY3mx9EPRIBpyg--XuSLATaJCYZXew.jpg"
+      ]
+    },
+    {
       "id": "f1796327461887",
       "naziv": "Brodić",
       "cena": 200,
@@ -44,5 +54,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-03T19:51:11.372Z"
+  "azurirano": "2026-12-04T11:08:30.993Z"
 }
