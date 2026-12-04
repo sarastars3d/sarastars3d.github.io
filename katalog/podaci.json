@@ -1,6 +1,16 @@
 {
   "figurice": [
     {
+      "id": "f1796383321170",
+      "naziv": "Kuca balon",
+      "cena": 50,
+      "status": "Dostupno",
+      "napomena": "Menja boju u zavisnosti od ugla.",
+      "slike": [
+        "slike/1NWFrxH1pWbwutzzOyGi4MdBHiy3Or5g1.jpg"
+      ]
+    },
+    {
       "id": "f1796383188700",
       "naziv": "Brodić",
       "cena": 200,
@@ -74,5 +84,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-04T11:19:55.256Z"
+  "azurirano": "2026-12-04T11:22:08.000Z"
 }
