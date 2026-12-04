@@ -1,6 +1,16 @@
 {
   "figurice": [
     {
+      "id": "f1796383188700",
+      "naziv": "Brodić",
+      "cena": 200,
+      "status": "Dostupno",
+      "napomena": "Može i u drugim bojama.",
+      "slike": [
+        "slike/19x4IhrmwzZ8fKGUEBLZ2Dcn_YiEVDcbZ.jpg"
+      ]
+    },
+    {
       "id": "f1796382678246",
       "naziv": "Maca koja spava",
       "cena": 500,
@@ -64,5 +74,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-04T11:11:24.864Z"
+  "azurirano": "2026-12-04T11:19:55.256Z"
 }
