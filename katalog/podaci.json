@@ -1,6 +1,20 @@
 {
   "figurice": [
     {
+      "id": "f1796385012848",
+      "naziv": "Pigić",
+      "cena": 100,
+      "status": "Dostupno",
+      "napomena": "Menja boju u zavisnosti od ugla.",
+      "slike": [
+        "slike/1ZQe3nTb45T5YrcuK_9epyd9QdOQ2tVZL.jpg",
+        "slike/1A8xbL71iKWOl7KcFBq-tiYbVsdPeqE0f.jpg",
+        "slike/1bD5ZdDdJD3Umj6knUd_ClSXFcA6hfuXG.jpg",
+        "slike/13qJzf7MVWpqERBEwBUbnyFpQpr40L8IN.jpg",
+        "slike/1KYR7cuSL-3-Pnyh5YbwTuRfvffO0WTFN.jpg"
+      ]
+    },
+    {
       "id": "f1796383901250",
       "naziv": "Rastegljiv pas",
       "cena": 300,
@@ -83,5 +97,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-04T11:38:25.425Z"
+  "azurirano": "2026-12-04T11:50:27.236Z"
 }
