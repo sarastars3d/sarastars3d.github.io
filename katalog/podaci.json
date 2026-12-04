@@ -1,6 +1,19 @@
 {
   "figurice": [
     {
+      "id": "f1796385151799",
+      "naziv": "Rastegljiva maca",
+      "cena": 300,
+      "status": "Dostupno",
+      "napomena": "Menja boju u zavisnosti od ugla",
+      "slike": [
+        "slike/1KfIXa_Vjw6vCc8s8-hwCHSsunviUY3u2.jpg",
+        "slike/1CK1-xp4eLIe1ZMRLEEwuHMtyhaE8r3WV.jpg",
+        "slike/1iakDxAWpKFyiXz1kvnbPGtrVW7pdy7uT.jpg",
+        "slike/1B_cogPtYxe4g-vHt74mpkpjk9Q9IEkFZ.jpg"
+      ]
+    },
+    {
       "id": "f1796385012848",
       "naziv": "Pigić",
       "cena": 100,
@@ -97,5 +110,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-04T11:50:27.236Z"
+  "azurirano": "2026-12-04T11:52:44.762Z"
 }
