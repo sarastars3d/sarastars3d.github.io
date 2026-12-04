@@ -1,16 +1,6 @@
 {
   "figurice": [
     {
-      "id": "f1796384075987",
-      "naziv": "Rastegljiva maca",
-      "cena": 300,
-      "status": "Dostupno",
-      "napomena": "Menja boju u zavisnosti od ugla.",
-      "slike": [
-        "slike/1EPpzFech76CaHZcUWswjvoGEQPQ6FpMu.jpg"
-      ]
-    },
-    {
       "id": "f1796383901250",
       "naziv": "Rastegljiv pas",
       "cena": 300,
@@ -18,16 +8,6 @@
       "napomena": "Može bilo koja boja",
       "slike": [
         "slike/1oKIaAlbAbA4uxiRO0AfEq1mMs2dzOINk.jpg"
-      ]
-    },
-    {
-      "id": "f1796383679210",
-      "naziv": "Pogić",
-      "cena": 100,
-      "status": "Dostupno",
-      "napomena": "Menja boju u zavisnosti od ugla.",
-      "slike": [
-        "slike/1gctfhEfqj51XakLieYpHnGgXt9VFZUMt.jpg"
       ]
     },
     {
@@ -103,5 +83,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-04T11:34:43.173Z"
+  "azurirano": "2026-12-04T11:38:25.425Z"
 }
