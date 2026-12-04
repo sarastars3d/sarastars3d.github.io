@@ -165,7 +165,7 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
     setTimeout(function () { el.classList.remove('vidljiv'); }, 2500);
   }
   document.getElementById('podeli').addEventListener('click', function () {
-    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'podeli-' + ${JSON.stringify(id)}, title: 'Podeli: ' + naziv, event: true }); } catch (e) {}
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'podeli-' + ${JSON.stringify(id)}, title: 'Podeli: ' + naziv, event: true, referrer: 'Podeli (sa stranice figurice)', no_session: true }); } catch (e) {}
     var tekst = 'Vidi ovu figuricu iz Sarine 3D radionice: ' + naziv + '! ⭐';
     if (navigator.share) { navigator.share({ title: naziv + ' – Sara stars', text: tekst, url: url }).catch(function () {}); return; }
     if (navigator.clipboard && navigator.clipboard.writeText) {
