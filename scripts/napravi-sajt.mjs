@@ -127,8 +127,8 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
 <body>
 <div class="wrap">
   <div class="top">
-    <a href="../../"><img src="../../../logo.svg" alt="Sara stars – ceo katalog"></a>
-    <a class="nazad" href="../../">← Ceo katalog</a>
+    <a href="../../../"><img src="../../../logo.svg" alt="Sara stars – ceo katalog"></a>
+    <a class="nazad" href="../../../">← Ceo katalog</a>
   </div>
   <article class="card">
     <div class="galerija">
@@ -146,7 +146,7 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
           Podeli
         </button>
-        <a class="btn sporedno" href="../../">Pogledaj sve figurice</a>
+        <a class="btn sporedno" href="../../../">Pogledaj sve figurice</a>
       </div>
     </div>
   </article>
