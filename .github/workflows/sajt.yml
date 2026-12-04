@@ -2,6 +2,8 @@ name: Objavi sajt
 
 # Pokreće se posle svake promene na glavnoj grani (i kad skript iz tabele
 # pošalje nove podatke), napravi stranice figurica i objavi sajt.
+# Pravljenje i objava su u dva odvojena koraka (posla), kako GitHub
+# preporučuje: ako objava zapne, „Re-run failed jobs" ponovi samo objavu.
 on:
   push:
     branches: [main]
@@ -17,21 +19,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  pravljenje:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Napravi sajt
+        run: node scripts/napravi-sajt.mjs
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
   objava:
+    needs: pravljenje
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - name: Napravi sajt
-        run: node scripts/napravi-sajt.mjs
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
