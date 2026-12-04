@@ -131,6 +131,9 @@
 (function () {
   var osnova = new URL('.', location.href).href;
 
+  function brojKlik(putanja, naslov) {
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: putanja, title: naslov, event: true }); } catch (e) {}
+  }
   function toast(tekst) {
     var t = document.getElementById('toast');
     t.textContent = tekst;
@@ -154,6 +157,7 @@
   }
 
   document.getElementById('podeli-katalog').addEventListener('click', function () {
+    brojKlik('podeli-katalog', 'Podeli: ceo katalog');
     podeli('Sara stars', 'Pogledaj 3D figurice iz Sarine radionice! ⭐', osnova);
   });
 
@@ -208,6 +212,7 @@
       var nap = el.querySelector('.napomena');
       if (f.napomena) nap.textContent = String(f.napomena); else nap.remove();
       el.querySelector('.share').addEventListener('click', function () {
+        brojKlik('podeli-' + id, 'Podeli: ' + f.naziv);
         podeli('Sara stars – ' + f.naziv,
           'Vidi ovu figuricu iz Sarine 3D radionice: ' + f.naziv + '! ⭐',
           osnova + (link || ''));
@@ -254,5 +259,6 @@
     });
 })();
 </script>
+<script data-goatcounter="https://sarastars3d.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
