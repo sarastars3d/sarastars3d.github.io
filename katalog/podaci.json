@@ -1,6 +1,16 @@
 {
   "figurice": [
     {
+      "id": "f1796383679210",
+      "naziv": "Pogić",
+      "cena": 100,
+      "status": "Dostupno",
+      "napomena": "Menja boju u zavisnosti od ugla.",
+      "slike": [
+        "slike/1gctfhEfqj51XakLieYpHnGgXt9VFZUMt.jpg"
+      ]
+    },
+    {
       "id": "f1796383565519",
       "naziv": "Okretalica",
       "cena": 300,
@@ -49,27 +59,6 @@
       "slike": [
         "slike/1ASBY3mx9EPRIBpyg--XuSLATaJCYZXew.jpg"
       ]
-    },
-    {
-      "id": "f1796327461887",
-      "naziv": "Brodić",
-      "cena": 200,
-      "status": "Dostupno",
-      "napomena": "",
-      "slike": [
-        "slike/1KnGwcx-ifpBS4UPQrt4g8gXrNDxqyRar.jpg",
-        "slike/1IoS6MtZdBe6Un9zA3wnyGc--DITfWmPw.jpg"
-      ]
-    },
-    {
-      "id": "f1796325120425",
-      "naziv": "Rastegljiva maca",
-      "cena": 300,
-      "status": "Dostupno",
-      "napomena": "Moze da se rasteže",
-      "slike": [
-        "slike/1nRLvNpS0hFRyXy1x5ubLSCfT_gC_rhPZ.jpg"
-      ]
     }
   ],
   "boje": [
@@ -94,5 +83,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-04T11:26:10.645Z"
+  "azurirano": "2026-12-04T11:28:04.920Z"
 }
