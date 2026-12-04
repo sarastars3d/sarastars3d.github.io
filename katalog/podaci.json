@@ -1,6 +1,16 @@
 {
   "figurice": [
     {
+      "id": "f1796384075987",
+      "naziv": "Rastegljiva maca",
+      "cena": 300,
+      "status": "Dostupno",
+      "napomena": "Menja boju u zavisnosti od ugla.",
+      "slike": [
+        "slike/1EPpzFech76CaHZcUWswjvoGEQPQ6FpMu.jpg"
+      ]
+    },
+    {
       "id": "f1796383901250",
       "naziv": "Rastegljiv pas",
       "cena": 300,
@@ -93,5 +103,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-04T11:31:47.035Z"
+  "azurirano": "2026-12-04T11:34:43.173Z"
 }
