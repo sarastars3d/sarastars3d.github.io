@@ -70,8 +70,8 @@ console.log(`Sajt je spreman u _site/ (${broj} stranica figurica).`);
 function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
   const naziv = esc(f.naziv);
   const slikeHtml = slike.length
-    ? slike.map((s, i) => `<img src="../../${esc(s)}" alt="${naziv}${slike.length > 1 ? ' – slika ' + (i + 1) : ''}"${i ? ' loading="lazy"' : ''}>`).join('\n      ')
-    : '<img class="bez" src="../../../maskota.svg" alt="">';
+    ? slike.map((s, i) => `<div class="slajd"><img src="../../${esc(s)}" alt="${naziv}${slike.length > 1 ? ' – slika ' + (i + 1) : ''}"${i ? ' loading="lazy"' : ''}></div>`).join('\n      ')
+    : '<div class="slajd"><img class="bez" src="../../../maskota.svg" alt=""></div>';
   return `<!doctype html>
 <html lang="sr">
 <head>
@@ -104,8 +104,9 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
   .card { background: #fff; border: 2px solid #EFD3E0; border-radius: 24px; overflow: hidden; }
   .galerija { position: relative; }
   .slike { position: relative; aspect-ratio: 4 / 5; background: #FFF6FA; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
-  .slike img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: contain; scroll-snap-align: start; }
-  .slike img.bez { padding: 22%; }
+  .slajd { flex: 0 0 100%; width: 100%; height: 100%; padding: 16px; display: flex; align-items: center; justify-content: center; scroll-snap-align: start; }
+  .slajd img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 12px; }
+  .slajd img.bez { width: 56%; border-radius: 0; }
   .vise { position: absolute; right: 12px; bottom: 12px; background: rgba(58, 35, 51, .75); color: #fff; font-size: 14px; padding: 3px 12px; border-radius: 999px; pointer-events: none; }
   .badge { position: absolute; left: 12px; top: 12px; background: var(--yellow); font-weight: 700; font-size: 15px; padding: 4px 14px; border-radius: 999px; }
   .body { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 8px; }
