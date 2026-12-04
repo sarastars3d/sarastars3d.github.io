@@ -1,6 +1,16 @@
 {
   "figurice": [
     {
+      "id": "f1796383565519",
+      "naziv": "Okretalica",
+      "cena": 300,
+      "status": "Dostupno",
+      "napomena": "Menja boju od zavisnosti ugla",
+      "slike": [
+        "slike/1FUD_6lfdo4xFIfqU593c-3dFy6nTUEnH.jpg"
+      ]
+    },
+    {
       "id": "f1796383321170",
       "naziv": "Kuca balon",
       "cena": 50,
@@ -84,5 +94,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-04T11:22:08.000Z"
+  "azurirano": "2026-12-04T11:26:10.645Z"
 }
