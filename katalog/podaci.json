@@ -1,6 +1,18 @@
 {
   "figurice": [
     {
+      "id": "f1796499729767",
+      "naziv": "Antialstres kuglica",
+      "cena": 200,
+      "status": "Dostupno",
+      "napomena": "Može da se okreće bilo kako.",
+      "slike": [
+        "slike/1-53T_2KwhzTxH5QUPZyLgYY4SZa5pYHi.jpg",
+        "slike/124vUw5ievXG3JD1FZdiK4m8QavbBZ2ja.jpg",
+        "slike/1u9hUgjx_CQbCIrChatvFQP8jyiDWo_Dv.jpg"
+      ]
+    },
+    {
       "id": "f1796385151799",
       "naziv": "Rastegljiva maca",
       "cena": 300,
@@ -110,5 +122,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-04T11:52:44.762Z"
+  "azurirano": "2026-12-05T19:42:22.660Z"
 }
