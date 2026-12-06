@@ -1,6 +1,20 @@
 {
   "figurice": [
     {
+      "id": "f1796587059064",
+      "naziv": "Polarni meda",
+      "cena": 150,
+      "status": "Dostupno",
+      "napomena": "Mnogo su slatki.",
+      "slike": [
+        "slike/1ACwVKTWd7bfBk3qOyGhMNXSYa25SF0aC.jpg",
+        "slike/1GdYRkoQzkWFDaAjAJvq0iJeYaGPKU0Yd.jpg",
+        "slike/1X3FueXBf2Eiy1JKpAXRhCANespnjYZup.jpg",
+        "slike/1rOEvMo2npqY_C4drlb_2yoBfJfGHzD75.jpg",
+        "slike/1LISFUoGAUxfPz2ldUCIU3IYcgTZn8yNT.jpg"
+      ]
+    },
+    {
       "id": "f1796499729767",
       "naziv": "Antialstres kuglica",
       "cena": 200,
@@ -122,5 +136,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-05T19:42:22.660Z"
+  "azurirano": "2026-12-06T19:57:56.413Z"
 }
