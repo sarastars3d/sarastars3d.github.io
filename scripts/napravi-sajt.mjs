@@ -93,7 +93,7 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
-  :root { --pink: #C2417A; --pink-soft: #FFE3EE; --purple: #6447B8; --yellow: #FFD84D; --ink: #3A2333; --muted: #6B5A66; }
+  :root { --pink: #C2417A; --pink-soft: #93E0DB; --purple: #6447B8; --yellow: #FFD84D; --ink: #3A2333; --muted: #6B5A66; }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: Nunito, system-ui, sans-serif; color: var(--ink); background: var(--pink-soft); line-height: 1.45; }
   .wrap { max-width: 640px; margin: 0 auto; padding: 16px 16px 40px; }
@@ -101,9 +101,9 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
   .top img { width: 150px; height: auto; display: block; }
   a.nazad { color: var(--purple); font-weight: 700; text-decoration: none; padding: 10px 4px; }
   a.nazad:hover { text-decoration: underline; }
-  .card { background: #fff; border: 2px solid #EFD3E0; border-radius: 24px; overflow: hidden; }
+  .card { background: #fff; border: 2px solid #C9EFEB; border-radius: 24px; overflow: hidden; }
   .galerija { position: relative; }
-  .slike { position: relative; aspect-ratio: 4 / 5; background: #FFF6FA; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .slike { position: relative; aspect-ratio: 4 / 5; background: #F1FBFA; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
   .slajd { flex: 0 0 100%; width: 100%; height: 100%; padding: 16px; display: flex; align-items: center; justify-content: center; scroll-snap-align: start; }
   .slajd img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 12px; }
   .slajd img.bez { width: 56%; border-radius: 0; }
