@@ -50,6 +50,12 @@ try {
 }
 
 const figurice = Array.isArray(podaci.figurice) ? podaci.figurice : [];
+const boje = (Array.isArray(podaci.boje) ? podaci.boje : []).filter((b) => b && b.naziv);
+const bojeHtml = boje.length ? `
+  <h2>Boje koje Sara trenutno ima</h2>
+  <div class="boje">
+    ${boje.map((b) => `<div class="boja"><span class="krug"${typeof b.hex === 'string' && /^#[0-9a-f]{6}$/i.test(b.hex) ? ` style="background:${b.hex}"` : ''}></span><span>${esc(b.naziv)}</span></div>`).join('\n    ')}
+  </div>` : '';
 let broj = 0;
 for (const f of figurice) {
   const id = String(f.id || '');
@@ -119,6 +125,10 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
   .btn.sporedno { background: #fff; color: var(--purple); }
   .btn svg { width: 18px; height: 18px; }
   .savet { text-align: center; color: var(--muted); font-size: 15px; margin-top: 18px; }
+  h2 { font-weight: 800; font-size: 24px; color: var(--pink); margin: 32px 0 14px; text-align: center; }
+  .boje { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+  .boja { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 84px; text-align: center; font-size: 15px; }
+  .krug { width: 54px; height: 54px; border-radius: 50%; border: 2px solid #D9C4CF; background: #fff; }
   .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(120px); background: var(--ink); color: #fff; padding: 10px 18px; border-radius: 999px; font-size: 15px; transition: transform .25s; }
   .toast.vidljiv { transform: translateX(-50%) translateY(0); }
   @media (prefers-reduced-motion: reduce) { .toast { transition: none; } }
@@ -150,7 +160,7 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
       </div>
     </div>
   </article>
-  <p class="savet">Sviđa ti se? Javi Sari ili joj pošalji ovaj link!</p>
+  <p class="savet">Sviđa ti se? Javi Sari ili joj pošalji ovaj link!</p>${bojeHtml}
 </div>
 <div class="toast" id="toast" role="status"></div>
 <script src="../../../galerija.js"></script>
