@@ -109,7 +109,8 @@ function stranica({ f, id, slike, cena, opis, url, ogSlika }) {
   a.nazad:hover { text-decoration: underline; }
   .card { background: #fff; border: 2px solid #C9EFEB; border-radius: 24px; overflow: hidden; }
   .galerija { position: relative; }
-  .slike { position: relative; aspect-ratio: 4 / 5; background: #E6DCFF; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .slike::-webkit-scrollbar { display: none; }
+  .slike { scrollbar-width: none; position: relative; aspect-ratio: 4 / 5; background: #E6DCFF; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
   .slajd { flex: 0 0 100%; width: 100%; height: 100%; padding: 16px; display: flex; align-items: center; justify-content: center; scroll-snap-align: start; }
   .slajd img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; border-radius: 12px; }
   .slajd img.bez { width: 56%; border-radius: 0; }
