@@ -1,6 +1,20 @@
 {
   "figurice": [
     {
+      "id": "f1796850821374",
+      "naziv": "Držač za joystick ps4",
+      "cena": 800,
+      "status": "Dostupno",
+      "napomena": "Izgleda kao da izlazi iz kamena.",
+      "slike": [
+        "slike/1Uz0qmulZh7Me0dvMnfWr1Me_62--IbXU.jpg",
+        "slike/1Wg96iD7zbWCLn4mVN8HbDlQ70Fc03D_w.jpg",
+        "slike/1-pZcsGz80Ick8zomB4G776O48gIqEM1x.jpg",
+        "slike/1IRXSbWHtLLYpUYXmJtAeO2W8M1cJpy3q.jpg",
+        "slike/1b2Zg-fvoda0yZMFIvxAfjWNZnC2uJklQ.jpg"
+      ]
+    },
+    {
       "id": "f1796850563457",
       "naziv": "Držač za ps4",
       "cena": 800,
@@ -150,5 +164,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-09T21:09:37.830Z"
+  "azurirano": "2026-12-09T21:13:55.338Z"
 }
