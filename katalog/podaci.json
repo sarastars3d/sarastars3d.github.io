@@ -15,23 +15,9 @@
       ]
     },
     {
-      "id": "f1796850563457",
-      "naziv": "Držač za ps4",
-      "cena": 800,
-      "status": "Dostupno",
-      "napomena": "Izgleda kao da izranja iz kamena.",
-      "slike": [
-        "slike/1zwQZp1Kpj3QPri5yeGme9xhPXuyJS1PA.jpg",
-        "slike/1LI5FGg0M-UarXjGo14A9k0p2_DXiIwkg.jpg",
-        "slike/1PahPNG-6E6HotwS61l_d-8DF8ibMon4z.jpg",
-        "slike/1qi0Blc2Vq6s1A2XMyLPmlYnD8L_Ie2LM.jpg",
-        "slike/1bOI1OjPHOeeb1HFXuyw1gvYN1sPJ6_o3.jpg"
-      ]
-    },
-    {
       "id": "f1796587059064",
       "naziv": "Polarni meda",
-      "cena": 150,
+      "cena": 200,
       "status": "Dostupno",
       "napomena": "Mnogo su slatki.",
       "slike": [
@@ -44,7 +30,7 @@
     },
     {
       "id": "f1796499729767",
-      "naziv": "Antialstres kuglica",
+      "naziv": "Antistres kuglica",
       "cena": 200,
       "status": "Dostupno",
       "napomena": "Može da se okreće bilo kako.",
@@ -70,7 +56,7 @@
     {
       "id": "f1796385012848",
       "naziv": "Pigić",
-      "cena": 100,
+      "cena": 200,
       "status": "Dostupno",
       "napomena": "Menja boju u zavisnosti od ugla.",
       "slike": [
@@ -104,7 +90,7 @@
     {
       "id": "f1796383321170",
       "naziv": "Kuca balon",
-      "cena": 50,
+      "cena": 100,
       "status": "Dostupno",
       "napomena": "Menja boju u zavisnosti od ugla.",
       "slike": [
@@ -134,7 +120,7 @@
     {
       "id": "f1796382504227",
       "naziv": "Nindža držač olovke",
-      "cena": 450,
+      "cena": 500,
       "status": "Dostupno",
       "napomena": "Nemojte da ga držite blizu toplih mesta.",
       "slike": [
@@ -164,5 +150,5 @@
       "hex": "#1C1C1C"
     }
   ],
-  "azurirano": "2026-12-09T21:13:55.338Z"
+  "azurirano": "2026-12-15T19:45:18.461Z"
 }
